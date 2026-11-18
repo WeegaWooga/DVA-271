@@ -19,7 +19,7 @@ static void (*input_cb)(char) = NULL;   // Pekare på callback för input, sätt
 static volatile int tx_busy = 0;    //Flagga för pågående utskrift
 
 
-void uarte_write(char* data, int length, nrfx_uarte_t uarte_instance)
+void uarte_write(char* data, int length, nrfx_uarte_t *uarte_instance)
 {
     nrfx_uarte_tx(uarte_instance, data, length, 0);
 }
@@ -36,22 +36,22 @@ void uarte_init(void)
     NVIC_ClearPendingIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(1)));
     NVIC_EnableIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(1)));
 
-    const nrfx_uarte_config_t uarte_config_0 = NRFX_UARTE_DEFAULT_CONFIG(PIN_TXD, PIN_RXD);
+    const nrfx_uarte_config_t uarte_config_0 = NRFX_UARTE_DEFAULT_CONFIG(PIN_TXD_0, PIN_RXD_0);
     nrfx_err_t errr = nrfx_uarte_init(&uarte_instance_0, &uarte_config_0, uarte_handler);
     if (errr != 0)
     {
         //kaboom
     }
 
-    const nrfx_uarte_config_t uarte_config_1 = NRFX_UARTE_DEFAULT_CONFIG(PIN_TXD, PIN_RXD);
+    const nrfx_uarte_config_t uarte_config_1 = NRFX_UARTE_DEFAULT_CONFIG(PIN_TXD_1, PIN_RXD_1);
     errr = nrfx_uarte_init(&uarte_instance_1, &uarte_config_1, NULL);
     if (errr != 0)
     {
         //kaboom
     }
 
-    nrfx_uarte_rx(uarte_instance_0, &rx_byte, 1);
-    nrfx_uarte_rx(uarte_instance_1, &rx_byte, 1);
+    nrfx_uarte_rx(&uarte_instance_0, &rx_byte, 1);
+    nrfx_uarte_rx(&uarte_instance_1, &rx_byte, 1);
 }
 
 void uarte_handler(nrfx_uarte_event_t const *p_event, nrfx_uarte_t uarte_instance)
@@ -66,7 +66,7 @@ void uarte_handler(nrfx_uarte_event_t const *p_event, nrfx_uarte_t uarte_instanc
         }
 
         tx_busy = 0;
-        nrfx_uarte_rx(uarte_instance, &rx_byte, 1);    //Återaktivera mottagning
+        nrfx_uarte_rx(&uarte_instance, &rx_byte, 1);    //Återaktivera mottagning
     }
 }
 
@@ -91,7 +91,7 @@ void read_string(char *msg, nrfx_uarte_t uarte_instance)
     int max_length = MAX_MSG_SIZE;
     for (int i = 0; i < max_length; i++)
     {
-        nrfx_uarte_rx(uarte_instance, &uarte_buffer, sizeof(uarte_buffer));
+        nrfx_uarte_rx(&uarte_instance, &uarte_buffer, sizeof(uarte_buffer));
         if (uarte_buffer == '\r')
         {
             msg[i] = '\0';
@@ -118,6 +118,6 @@ void send_int(int sent_int, nrfx_uarte_t uarte_instance)
 {
     char char_buffer[10];
     sprintf(char_buffer, "%d", sent_int);
-    uarte_write(char_buffer, strlen(char_buffer), uarte_instance);
+    uarte_write(char_buffer, strlen(char_buffer), &uarte_instance);
 }
 

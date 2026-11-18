@@ -30,7 +30,7 @@ extern char uarte_buffer;
 void uart_set_input_callback(void (*cb)(char));
 void uarte_handler(nrfx_uarte_event_t const *p_event, nrfx_uarte_t uarte_instance);
 
-void uarte_write(char* data, int length, nrfx_uarte_t uarte_instance);
+void uarte_write(char* data, int length, nrfx_uarte_t *uarte_instance);
 void uarte_init(void);
 void rtc_init(void);
 void systick_init(void);
