@@ -5,10 +5,10 @@
 #ifndef BOARD_INIT_H
 #define BOARD_INIT_H
 
-#define PIN_TXD_0 20
-#define PIN_RXD_0 22
-#define PIN_TXD_1 36
-#define PIN_RXD_1 37
+#define PIN_TXD_0 36
+#define PIN_RXD_0 37
+#define PIN_TXD_1 8
+#define PIN_RXD_1 10
 
 #define BUTTON1 23
 #define BUTTON2 24
