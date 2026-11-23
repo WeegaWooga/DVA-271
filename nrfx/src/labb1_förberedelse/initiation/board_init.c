@@ -8,15 +8,13 @@
 #include <nrf_gpio.h>
 #include <nrfx_systick.h>
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
 nrfx_rtc_t rtc_instance = NRFX_RTC_INSTANCE(0);
 nrfx_uarte_t uarte_instance_0 = NRFX_UARTE_INSTANCE(0);
 nrfx_uarte_t uarte_instance_1 = NRFX_UARTE_INSTANCE(1);
 char uarte_buffer;
-
-static volatile char rx_byte;
-static void (*input_cb)(char) = NULL;   // Pekare på callback för input, sätts från main.c
-static volatile int tx_busy = 0;    //Flagga för pågående utskrift
 
 
 void uarte_write(char* data, int length, nrfx_uarte_t *uarte_instance)
@@ -24,37 +22,46 @@ void uarte_write(char* data, int length, nrfx_uarte_t *uarte_instance)
     nrfx_uarte_tx(uarte_instance, data, length, 0);
 }
 
-void uart_set_input_callback(void (*cb)(char))
-{
-    input_cb = cb;
-}
-
 void uarte_init(void)
 {
-    NVIC_ClearPendingIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(0)));
-    NVIC_EnableIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(0)));
-    NVIC_ClearPendingIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(1)));
-    NVIC_EnableIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(1)));
-
     const nrfx_uarte_config_t uarte_config_0 = NRFX_UARTE_DEFAULT_CONFIG(PIN_TXD_0, PIN_RXD_0);
-    nrfx_err_t errr = nrfx_uarte_init(&uarte_instance_0, &uarte_config_0, uarte_handler);
+    nrfx_err_t errr = nrfx_uarte_init(&uarte_instance_0, &uarte_config_0, NULL);
     if (errr != 0)
     {
         //kaboom
     }
 
     const nrfx_uarte_config_t uarte_config_1 = NRFX_UARTE_DEFAULT_CONFIG(PIN_TXD_1, PIN_RXD_1);
-    errr = nrfx_uarte_init(&uarte_instance_1, &uarte_config_1, NULL);
+    errr = nrfx_uarte_init(&uarte_instance_1, &uarte_config_1, uarte_handler);
     if (errr != 0)
     {
         //kaboom
     }
 
-    nrfx_uarte_rx(&uarte_instance_0, &rx_byte, 1);
-    nrfx_uarte_rx(&uarte_instance_1, &rx_byte, 1);
+    nrfx_uarte_rx(&uarte_instance_0, rx_buffer, 1);
+    nrfx_uarte_rx(&uarte_instance_1, tx_buffer, 1);
 }
 
-void uarte_handler(nrfx_uarte_event_t const *p_event, nrfx_uarte_t uarte_instance)
+void uarte_handler(nrfx_uarte_event_t const *p_event, void *p_context)
+{
+    if (p_event->type == NRFX_UARTE_EVT_RX_DONE)
+    {
+        rx_flag = true;
+    }
+    if (p_event->type == NRFX_UARTE_EVT_TX_DONE)
+    {
+        tx_flag = true;
+    }
+}
+
+void interupts(void)
+{
+    NVIC_ClearPendingIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(0)));
+    NVIC_EnableIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(0)));
+    NVIC_ClearPendingIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(1)));
+    NVIC_EnableIRQ(NRFX_IRQ_NUMBER_GET(NRF_UARTE_INST_GET(1)));
+}
+/*void uarte_handler(nrfx_uarte_event_t const *p_event, nrfx_uarte_t uarte_instance)
 {
     if (p_event->type == NRFX_UARTE_EVT_RX_DONE)    //Mottagning klar
     {
@@ -68,7 +75,7 @@ void uarte_handler(nrfx_uarte_event_t const *p_event, nrfx_uarte_t uarte_instanc
         tx_busy = 0;
         nrfx_uarte_rx(&uarte_instance, &rx_byte, 1);    //Återaktivera mottagning
     }
-}
+}*/
 
 void rtc_init(void)
 {
