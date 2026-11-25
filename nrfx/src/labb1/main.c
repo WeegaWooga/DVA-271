@@ -18,7 +18,7 @@
 
 #define PIN_BB_TX 38
 
-#define BUF_SIZE 2
+#define BUF_SIZE 4
 
 nrfx_uarte_t uarte_instance_0 = NRFX_UARTE_INSTANCE(0);
 nrfx_uarte_t uarte_instance_1 = NRFX_UARTE_INSTANCE(1);
@@ -39,6 +39,7 @@ void uarte_handler_0(nrfx_uarte_event_t const *p_event, void *p_context)
     (void)p_context;
     if (p_event->type == NRFX_UARTE_EVT_RX_DONE)
     {
+        //Lägg in mottagen byte i buffer och flytta head
         rx_buffer0[head0] = rxByte0;
         head0 = (head0 + 1) % BUF_SIZE;
         nrfx_uarte_rx(&uarte_instance_0, &rxByte0, 1);
@@ -50,6 +51,7 @@ void uarte_handler_1(nrfx_uarte_event_t const *p_event, void *p_context)
     (void)p_context;
     if (p_event->type == NRFX_UARTE_EVT_RX_DONE)
     {
+        //Lägg in mottagen byte i buffer och flytta head
         rx_buffer1[head1] = rxByte1;
         head1 = (head1 + 1) % BUF_SIZE;
         nrfx_uarte_rx(&uarte_instance_1, &rxByte1, 1);
@@ -85,7 +87,7 @@ void uarte_init(void)
 // har stabilt minne (måste ligga i RAM, inte t.ex. flash).
 static void uarte_write_blocking(int uart, const uint8_t *data, size_t len)
 {
-    static uint8_t tx_buffer0[BUF_SIZE];
+    static uint8_t tx_buffer0[BUF_SIZE];    //Static då buffert måste finnas kvar
     static uint8_t tx_buffer1[BUF_SIZE];
     uint8_t *tx_buffer;
     nrfx_uarte_t *inst;
@@ -106,12 +108,13 @@ static void uarte_write_blocking(int uart, const uint8_t *data, size_t len)
     if (len > BUF_SIZE) len = BUF_SIZE; // begränsa om buffert går över max size
 
     while (nrfx_uarte_tx_in_progress(inst)) {}   // vänta på ev. tidigare TX
-    memcpy(tx_buffer, data, len);
+    memcpy(tx_buffer, data, len);   // kopiera data till statisk buffer
     nrfx_err_t err = nrfx_uarte_tx(inst, tx_buffer, len, 0);
-    (void)err; // kontrollera gärna: err == NRFX_SUCCESS
-    while (nrfx_uarte_tx_in_progress(inst)) {}
+    (void)err; // Ingen error check för jag lat
+    while (nrfx_uarte_tx_in_progress(inst)) {}  // Vänta tills sändningen är klar
 }
 
+//Bit bang
 void uart_bb_tx(uint32_t pin, uint8_t data, float baudrate)
 {
     uint32_t cycles_per_bit = (uint32_t)((SystemCoreClock / baudrate) + 0.5f);
@@ -123,6 +126,7 @@ void uart_bb_tx(uint32_t pin, uint8_t data, float baudrate)
     nrf_gpio_cfg_output(pin);
     nrf_gpio_pin_write(pin, 1); // Idle level
 
+    // Absolut tidpunkt i cyckler då nuvarande bit ska ta slut
     uint32_t target = dwt_get_cycle() + cycles_per_bit;
 
     // Startbit
@@ -148,7 +152,7 @@ void uart_bb_tx(uint32_t pin, uint8_t data, float baudrate)
     // Stopbit
     nrf_gpio_pin_write(pin, 1);
     target += cycles_per_bit;
-    dwt_delay_until_cycle(target);
+    dwt_delay_until_cycle(target);  // Busy tills biten skickats klart
 }
 
 // Konvertera en sträng till bit-bang och skicka den med angiven baudrate

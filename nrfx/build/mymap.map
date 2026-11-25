@@ -1,0 +1,2034 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o (exit)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o) (__sread)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o (memset)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o) (_close_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o) (errno)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o) (_impure_ptr)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o) (_lseek_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o) (_read_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o) (_write_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o (__libc_init_array)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+                              C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o (memcpy)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o) (_free_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o) (_malloc_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o) (__malloc_lock)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o) (_fflush_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o) (_sbrk_r)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o) (_close)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o) (_lseek)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o) (_read)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o) (_sbrk)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o) (_write)
+C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
+                              C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o) (_exit)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+ .ARM.extab     0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_1
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_2
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_3
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_4
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_5
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_6
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_7
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_8
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_9
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_10
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_11
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_12
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_13
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_14
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_15
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_16
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_18
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_19
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_20
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_21
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_22
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_23
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_26
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_27
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_28
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_29
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_30
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_31
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_32
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_33
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_34
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_36
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_37
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_43
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_44
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_45
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_47
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_50
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_51
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_52
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_53
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_54
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_57
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_58
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_59
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_62
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_65
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_66
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_67
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_70
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_71
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_72
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_73
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_74
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_75
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_76
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_77
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_79
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_80
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_81
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_82
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_83
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_84
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_85
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_86
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_87
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_90
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_91
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_93
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_95
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_99
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_103
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_105
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_106
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_107
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_109
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_110
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_112
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_113
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_114
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_115
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_116
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_117
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_119
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_121
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_122
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_133
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_134
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_135
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_136
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_137
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_138
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_152
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_153
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_154
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_157
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_158
+                0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_161
+                0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.SystemCoreClockUpdate
+                0x00000000       0x2c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.SystemLockFICRNS
+                0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.tail0     0x00000000        0x1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.tail1     0x00000000        0x1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.uarte_write_blocking
+                0x00000000       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.tx_buffer0.1
+                0x00000000        0x2 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.tx_buffer1.0
+                0x00000000        0x2 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000      0xaf0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x56 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x51 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000      0x103 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000      0x1df C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x29 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0xfb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000     0x1685 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x5e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000      0x7ba C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000    0x1248c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x52 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x12 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00000000      0x44e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .text          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000      0xaf0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x56 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x51 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000      0x103 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000      0x1df C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x29 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0xfb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000     0x1685 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x5e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000      0x7ba C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000    0x1248c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x52 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x12 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_txrx_pins_disconnect
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_tx_pin_get
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_rx_pin_get
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_rts_pin_get
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_cts_pin_get
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_hwfc_pins_disconnect
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_tx_buffer_set
+                0x00000000       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_int_uninit
+                0x00000000       0x14 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_tx_abort
+                0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_stop
+                0x00000000       0x60 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_tx_start
+                0x00000000       0x4c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_pins_get
+                0x00000000       0x4a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_pins_disconnect
+                0x00000000       0x20 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_event_check
+                0x00000000       0x2c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_tx_buffer_set
+                0x00000000       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_cfg_default
+                0x00000000       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_gpio_cfg_default
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.pins_to_default
+                0x00000000       0xb0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_reconfigure
+                0x00000000       0x84 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_uninit
+                0x00000000       0x90 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_tx
+                0x00000000       0xf8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_tx_in_progress
+                0x00000000       0x38 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_rx_ready
+                0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_errorsrc_get
+                0x00000000       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_tx_abort
+                0x00000000       0x4c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfx_uarte_rx_abort
+                0x00000000       0x60 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0xaf0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x5f9 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x56 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x51 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x103 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x1df C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x189 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x38c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x4a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x58 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x1de C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x17 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0xee C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x29 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0xfb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000     0x1685 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x5e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x7ba C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000    0x1248c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x52 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x12 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0xa39 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x44e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x10f C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000      0x157 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0xf1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x4c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x17 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00000000       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrfx_systick_us_tick
+                0x00000000       0x30 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrfx_systick_get
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrfx_systick_test
+                0x00000000       0x38 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrfx_systick_delay_us
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0xaf0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x5f9 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x56 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x51 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x103 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x1df C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x189 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x38c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x4a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x58 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x1de C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x17 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0xee C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x29 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0xfb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000     0x1685 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x5e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x7ba C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000    0x1248c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x52 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x12 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0xa39 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x44e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x10f C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000      0x157 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0xf1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x4c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .group         0x00000000        0xc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .data          0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .bss           0x00000000        0x0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_cc_set
+                0x00000000       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_int_enable
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_int_disable
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_counter_get
+                0x00000000       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_prescaler_set
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_task_trigger
+                0x00000000       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_event_enable
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_periph_configure
+                0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_int_init
+                0x00000000       0x74 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_int_uninit
+                0x00000000       0x14 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_stop
+                0x00000000       0x32 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_event_int_clear_enable
+                0x00000000       0x5c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_event_int_disable
+                0x00000000       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_cc_set
+                0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_int_disable
+                0x00000000       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_event_check
+                0x00000000       0x2c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_event_clear
+                0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_counter_get
+                0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_task_trigger
+                0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.__nrfy_internal_rtc_event_enabled_clear
+                0x00000000       0x38 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_init
+                0x00000000       0xa8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_uninit
+                0x00000000       0x40 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_enable
+                0x00000000       0x30 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_disable
+                0x00000000       0x30 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_cc_disable
+                0x00000000       0x8c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_cc_set
+                0x00000000       0xd4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_tick_enable
+                0x00000000       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_tick_disable
+                0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_overflow_enable
+                0x00000000       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_overflow_disable
+                0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfx_rtc_max_ticks_get
+                0x00000000       0x48 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0xaf0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x5f9 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x56 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x51 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x103 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x1df C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x189 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x38c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x4a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x58 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x1de C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x17 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0xee C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x29 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0xfb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000     0x1685 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x5e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x7ba C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000    0x1248c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x52 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x12 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0xa39 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x44e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x10f C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000      0x157 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0xf1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x4c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x46 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x1d C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_macro   0x00000000       0x41 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.std      0x00000000       0x6c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x18 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x40 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000       0x3c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0xc C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0xc C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x30 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0x3c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x00000000       0x34 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x22 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0x8 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000000       0x88 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000000       0x2c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xac C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .bss.errno     0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000       0x4c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x00000000       0x2c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000000       0x2c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+ .debug_frame   0x00000000       0x2c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init_recursive
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire_recursive
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release_recursive
+                0x00000000        0x2 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___malloc_recursive_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___sfp_recursive_mutex
+                0x00000000        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x00000000       0xb0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .text.memcpy   0x00000000       0x1a C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x00000000       0x28 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memcpy-stub.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+ .text._free_r  0x00000000       0x94 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .text.sbrk_aligned
+                0x00000000       0x44 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x100 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_sbrk_start
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .bss.__malloc_free_list
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0xc C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0xc C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x108 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x50 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000000       0x5c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .text._close   0x00000000       0x10 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .gnu.warning._close
+                0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .debug_frame   0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(close.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .text._lseek   0x00000000       0x10 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .gnu.warning._lseek
+                0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .debug_frame   0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(lseek.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .text._read    0x00000000       0x10 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .gnu.warning._read
+                0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .debug_frame   0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(read.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .text._sbrk    0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .bss.heap_end.0
+                0x00000000        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .text._write   0x00000000       0x10 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .gnu.warning._write
+                0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .debug_frame   0x00000000       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .ARM.attributes
+                0x00000000       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(write.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+ .text          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+ .data          0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+ .bss           0x00000000        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x00000000         0x00100000         xr
+EXTFLASH         0x10000000         0x08000000         xr
+RAM              0x20000000         0x00040000         xrw
+RAM1             0x20040000         0x0003f000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+LOAD C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libm.a
+START GROUP
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libgcc.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libg_nano.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a
+END GROUP
+START GROUP
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libgcc.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a
+END GROUP
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+START GROUP
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libgcc.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc.a
+LOAD C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a
+END GROUP
+                0x00000000                        . = ALIGN (ORIGIN (FLASH), 0x4)
+
+.vectors        0x00000000      0x400
+                0x00000000                        __vectors_start = .
+ *(.isr_vector)
+ .isr_vector    0x00000000      0x400 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+                0x00000000                __isr_vector
+ *(.vectors)
+                0x00000400                        __vectors_size = SIZEOF (.vectors)
+                0x00000400                        __vectors_end = (__vectors_start + __vectors_size)
+                0x00000001                        ASSERT (((__vectors_start == __vectors_end) || ((__vectors_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .vectors is too large to fit in FLASH memory segment)
+                0x00000400                        . = ALIGN (0x4)
+
+.ctors          0x00000400        0x0
+                0x00000400                        __ctors_start = .
+                0x00000400                        __CTOR_LIST__ = .
+ *crtbegin*.o(.ctors)
+ *(EXCLUDE_FILE(*crtend*.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+                0x00000400                        __CTOR_END__ = .
+                0x00000000                        __ctors_size = SIZEOF (.ctors)
+                0x00000400                        __ctors_end = (__ctors_start + __ctors_size)
+                0x00000001                        ASSERT (((__ctors_start == __ctors_end) || ((__ctors_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .ctors is too large to fit in FLASH memory segment)
+                0x00000400                        . = ALIGN (0x4)
+
+.dtors          0x00000400        0x0
+                0x00000400                        __dtors_start = .
+                0x00000400                        __DTOR_LIST__ = .
+ *crtbegin*.o(.dtors)
+ *(EXCLUDE_FILE(*crtend*.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *(.dtors)
+                0x00000400                        __DTOR_END__ = .
+                0x00000000                        __dtors_size = SIZEOF (.dtors)
+                0x00000400                        __dtors_end = (__dtors_start + __dtors_size)
+                0x00000001                        ASSERT (((__dtors_start == __dtors_end) || ((__dtors_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .dtors is too large to fit in FLASH memory segment)
+                0x00000400                        . = ALIGN (0x4)
+
+.rodata         0x00000400        0xb
+                0x00000400                        . = ALIGN (0x4)
+                0x00000400                        __rodata_start = .
+ *(.rodata*)
+ .rodata        0x00000400        0xb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ *(.srodata .srodata.*)
+                0x0000000b                        __rodata_size = SIZEOF (.rodata)
+                0x0000040b                        __rodata_end = (__rodata_start + __rodata_size)
+                0x00000001                        ASSERT (((__rodata_start == __rodata_end) || ((__rodata_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .rodata is too large to fit in FLASH memory segment)
+
+.ARM.exidx      0x0000040c        0x8
+ .ARM.exidx     0x0000040c        0x8 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+                                 0x10 (size before relaxing)
+                0x00000414                        . = ALIGN (0x4)
+
+.text           0x00000414     0x218c
+                0x00000414                        __text_start = .
+ *(.startup)
+ *(.startup*)
+ *(.text*)
+ .text.deregister_tm_clones
+                0x00000414       0x1c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .text.register_tm_clones
+                0x00000430       0x28 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x00000458       0x28 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .text.frame_dummy
+                0x00000480       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .text          0x000004a4       0x7c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+                0x000004a4                _stack_init
+                0x000004ac                _start
+                0x000004ac                _mainCRTStartup
+ .text          0x00000520       0x88 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+                0x00000520                Reset_Handler
+                0x00000590                NMI_Handler
+                0x00000592                HardFault_Handler
+                0x00000594                MemoryManagement_Handler
+                0x00000596                BusFault_Handler
+                0x00000598                UsageFault_Handler
+                0x0000059a                SecureFault_Handler
+                0x0000059c                SVC_Handler
+                0x0000059e                DebugMon_Handler
+                0x000005a0                PendSV_Handler
+                0x000005a2                SysTick_Handler
+                0x000005a4                IPC_IRQHandler
+                0x000005a4                SERIAL2_IRQHandler
+                0x000005a4                PWM3_IRQHandler
+                0x000005a4                QDEC1_IRQHandler
+                0x000005a4                FPU_IRQHandler
+                0x000005a4                USBD_IRQHandler
+                0x000005a4                I2S0_IRQHandler
+                0x000005a4                EGU3_IRQHandler
+                0x000005a4                KMU_IRQHandler
+                0x000005a4                CRYPTOCELL_IRQHandler
+                0x000005a4                EGU2_IRQHandler
+                0x000005a4                TIMER0_IRQHandler
+                0x000005a4                WDT0_IRQHandler
+                0x000005a4                SPIM4_IRQHandler
+                0x000005a4                EGU4_IRQHandler
+                0x000005a4                SPU_IRQHandler
+                0x000005a4                EGU0_IRQHandler
+                0x000005a4                GPIOTE1_IRQHandler
+                0x000005a4                TIMER1_IRQHandler
+                0x000005a4                PWM2_IRQHandler
+                0x000005a4                SERIAL3_IRQHandler
+                0x000005a4                Default_Handler
+                0x000005a4                EGU1_IRQHandler
+                0x000005a4                EGU5_IRQHandler
+                0x000005a4                SAADC_IRQHandler
+                0x000005a4                GPIOTE0_IRQHandler
+                0x000005a4                PWM1_IRQHandler
+                0x000005a4                QDEC0_IRQHandler
+                0x000005a4                PWM0_IRQHandler
+                0x000005a4                RTC1_IRQHandler
+                0x000005a4                USBREGULATOR_IRQHandler
+                0x000005a4                NFCT_IRQHandler
+                0x000005a4                WDT1_IRQHandler
+                0x000005a4                CACHE_IRQHandler
+                0x000005a4                TIMER2_IRQHandler
+                0x000005a4                QSPI_IRQHandler
+                0x000005a4                COMP_LPCOMP_IRQHandler
+                0x000005a4                CLOCK_POWER_IRQHandler
+                0x000005a4                PDM0_IRQHandler
+ .text.nrf53_errata_42
+                0x000005a8       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_46
+                0x0000060c       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_49
+                0x00000670       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_55
+                0x000006d4       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_64
+                0x00000738       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_69
+                0x0000079c       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_97
+                0x00000800       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_140
+                0x00000864       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_errata_160
+                0x000008c8       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.nrf53_handle_approtect
+                0x0000092c       0x2c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .text.SystemInit
+                0x00000958      0x224 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+                0x00000958                SystemInit
+ .text.SystemStoreFICRNS
+                0x00000b7c       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+                0x00000b7c                SystemStoreFICRNS
+ .text.__NVIC_EnableIRQ
+                0x00000be0       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.__NVIC_ClearPendingIRQ
+                0x00000c1c       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_pin_port_decode
+                0x00000c58       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_cfg
+                0x00000c94       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_cfg_output
+                0x00000d10       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_pin_set
+                0x00000d34       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_pin_clear
+                0x00000d5e       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_pin_write
+                0x00000d88       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_port_out_set
+                0x00000dae       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_port_out_clear
+                0x00000dca       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.nrf_gpio_pin_port_number_extract
+                0x00000de6       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ *fill*         0x00000e0e        0x2 
+ .text.uarte_handler_0
+                0x00000e10       0x5c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x00000e10                uarte_handler_0
+ .text.uarte_handler_1
+                0x00000e6c       0x5c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x00000e6c                uarte_handler_1
+ .text.uarte_init
+                0x00000ec8       0xc8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x00000ec8                uarte_init
+ .text.uart_bb_tx
+                0x00000f90       0xd0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x00000f90                uart_bb_tx
+ .text.bb_send_string
+                0x00001060       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .text.main     0x00001094       0x40 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x00001094                main
+ .text.dwt_init
+                0x000010d4       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+                0x000010d4                dwt_init
+ .text.dwt_get_cycle
+                0x00001108       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+                0x00001108                dwt_get_cycle
+ .text.dwt_delay_until_cycle
+                0x00001120       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+                0x00001120                dwt_delay_until_cycle
+ .text.nrf_event_readback
+                0x00001148       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_barrier_w
+                0x00001160        0xe C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_barrier_r
+                0x0000116e        0xe C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_barrier_rw
+                0x0000117c        0xe C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_dma_accessible_check
+                0x0000118a       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_event_clear
+                0x000011b2       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_event_check
+                0x000011dc       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_shorts_enable
+                0x00001206       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_shorts_disable
+                0x0000122c       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_int_enable
+                0x00001254       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_int_disable
+                0x00001272       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_errorsrc_get_and_clear
+                0x00001290       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_enable
+                0x000012b6       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_disable
+                0x000012d2       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_txrx_pins_set
+                0x000012ee       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_hwfc_pins_set
+                0x00001316       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_task_trigger
+                0x0000133e       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_configure
+                0x00001360       0x36 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_baudrate_set
+                0x00001396       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_tx_amount_get
+                0x000013b4       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_rx_buffer_set
+                0x000013ce       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_uarte_rx_amount_get
+                0x000013f6       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_periph_configure
+                0x00001410       0x72 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_int_init
+                0x00001482       0xb8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_events_process
+                0x0000153a       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_rx_start
+                0x00001560       0x48 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_event_clear
+                0x000015a8       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_shorts_enable
+                0x000015ca       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_shorts_disable
+                0x000015e8       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_int_enable
+                0x00001606       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_int_disable
+                0x00001624       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_errorsrc_get_and_clear
+                0x00001642       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_enable
+                0x00001664       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_disable
+                0x0000167e       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_task_trigger
+                0x00001698       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_tx_amount_get
+                0x000016ba       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_rx_buffer_set
+                0x000016dc       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_uarte_rx_amount_get
+                0x000016fe       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.__nrfy_internal_uarte_event_enabled_clear
+                0x00001720       0x38 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.__nrfy_internal_uarte_event_handle
+                0x00001758       0x6e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.__nrfy_internal_uarte_events_process
+                0x000017c6       0xf2 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_pin_port_decode
+                0x000018b8       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_cfg
+                0x000018f4       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_cfg_output
+                0x00001970       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_cfg_input
+                0x00001994       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_pin_set
+                0x000019bc       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_port_out_set
+                0x000019e6       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrf_gpio_pin_port_number_extract
+                0x00001a02       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_gpio_cfg_output
+                0x00001a2a       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_gpio_cfg_input
+                0x00001a44       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.nrfy_gpio_pin_set
+                0x00001a66       0x1a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.uarte_configure
+                0x00001a80      0x138 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.apply_workaround_for_enable_anomaly
+                0x00001bb8       0x8e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ *fill*         0x00001c46        0x2 
+ .text.nrfx_uarte_init
+                0x00001c48       0xb4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+                0x00001c48                nrfx_uarte_init
+ .text.nrfx_uarte_rx
+                0x00001cfc      0x194 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+                0x00001cfc                nrfx_uarte_rx
+ .text.rx_done_event
+                0x00001e90       0x30 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.tx_done_event
+                0x00001ec0       0x36 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ *fill*         0x00001ef6        0x2 
+ .text.irq_handler
+                0x00001ef8      0x164 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .text.SERIAL0_IRQHandler
+                0x0000205c       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+                0x0000205c                SERIAL0_IRQHandler
+ .text.SERIAL1_IRQHandler
+                0x00002074       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+                0x00002074                SERIAL1_IRQHandler
+ .text.nrf_systick_csr_set
+                0x0000208c       0x20 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrf_systick_load_set
+                0x000020ac       0x20 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrf_systick_val_get
+                0x000020cc       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrfx_systick_ms_tick
+                0x000020e4       0x30 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .text.nrfx_systick_init
+                0x00002114       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+                0x00002114                nrfx_systick_init
+ .text.nrfx_systick_delay_ticks
+                0x0000212a       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+                0x0000212a                nrfx_systick_delay_ticks
+ .text.nrfx_systick_delay_ms
+                0x00002158       0x90 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+                0x00002158                nrfx_systick_delay_ms
+ .text.nrf_event_readback
+                0x000021e8       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_barrier_w
+                0x00002200        0xe C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_barrier_r
+                0x0000220e        0xe C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_barrier_rw
+                0x0000221c        0xe C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_int_enable_check
+                0x0000222a       0x20 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_event_check
+                0x0000224a       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_event_clear
+                0x00002274       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_event_disable
+                0x0000229e       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrf_rtc_compare_event_get
+                0x000022bc       0x20 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_events_process
+                0x000022dc       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_int_enable_check
+                0x000022fe       0x26 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.nrfy_rtc_event_disable
+                0x00002324       0x1e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.__nrfy_internal_rtc_event_handle
+                0x00002342       0x6e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.__nrfy_internal_rtc_events_process
+                0x000023b0       0x68 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.irq_handler
+                0x00002418       0xcc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .text.RTC0_IRQHandler
+                0x000024e4       0x18 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+                0x000024e4                RTC0_IRQHandler
+ .text.exit     0x000024fc       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+                0x000024fc                exit
+ .text.memset   0x00002520       0x10 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+                0x00002520                memset
+ .text.__libc_init_array
+                0x00002530       0x48 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+                0x00002530                __libc_init_array
+ .text._exit    0x00002578        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
+                0x00002578                _exit
+                0x0000257c                        . = ALIGN (0x4)
+ *(.init)
+ .init          0x0000257c        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+                0x0000257c                _init
+ .init          0x00002580        0x8 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+                0x00002588                        . = ALIGN (0x4)
+                0x00002588                        __preinit_array_start = .
+ *(.preinit_array)
+                0x00002588                        __preinit_array_end = .
+                0x00002588                        . = ALIGN (0x4)
+                0x00002588                        __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x00002588        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+                0x0000258c                        __init_array_end = .
+ *(.fini)
+ .fini          0x0000258c        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+                0x0000258c                _fini
+ .fini          0x00002590        0x8 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+                0x00002598                        . = ALIGN (0x4)
+                0x00002598                        __fini_array_start = .
+ *(.fini_array)
+ .fini_array    0x00002598        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ *(SORT_BY_NAME(.fini_array.*))
+                0x0000259c                        __fini_array_end = .
+                0x0000259c                        . = ALIGN (0x4)
+ *(.eh_frame*)
+ .eh_frame      0x0000259c        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .eh_frame      0x0000259c        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+                0x000025a0                        . = ALIGN (0x4)
+ *(.eh_frame_hdr)
+                0x000025a0                        . = ALIGN (0x4)
+ *(.hash)
+ *(.gnu.hash)
+                0x000025a0                        . = ALIGN (0x4)
+ *(.gnu_extab* .gnu.linkonce.extab.*)
+                0x000025a0                        . = ALIGN (0x4)
+                0x000025a0                        __exidx_start = .
+ *(.gnu_exidx* .gnu.linkonce.exidx.*)
+                0x000025a0                        . = ALIGN (0x4)
+                0x000025a0                        __exidx_end = .
+                0x0000218c                        __text_size = SIZEOF (.text)
+                0x000025a0                        __text_end = (__text_start + __text_size)
+                0x00000001                        ASSERT (((__text_start == __text_end) || ((__text_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .text is too large to fit in FLASH memory segment)
+
+.glue_7         0x000025a0        0x0
+ .glue_7        0x000025a0        0x0 linker stubs
+
+.glue_7t        0x000025a0        0x0
+ .glue_7t       0x000025a0        0x0 linker stubs
+
+.vfp11_veneer   0x000025a0        0x0
+ .vfp11_veneer  0x000025a0        0x0 linker stubs
+
+.v4_bx          0x000025a0        0x0
+ .v4_bx         0x000025a0        0x0 linker stubs
+
+.iplt           0x000025a0        0x0
+ .iplt          0x000025a0        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+
+.rel.dyn        0x000025a0        0x0
+ .rel.iplt      0x000025a0        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+                0x000025a0                        . = ALIGN (0x4)
+
+.copy.table     0x000025a0       0x30
+                0x000025a0                        __copy_table_start__ = .
+                0x000025a0        0x4 LONG 0x25e8 __data_load_start
+                0x000025a4        0x4 LONG 0x20000000 __data_start
+                0x000025a8        0x4 LONG 0x5 ((__data_end - __data_start) / 0x4)
+                0x000025ac        0x4 LONG 0x25fc __sdata_load_start
+                0x000025b0        0x4 LONG 0x20000014 __sdata_start
+                0x000025b4        0x4 LONG 0x0 ((__sdata_end - __sdata_start) / 0x4)
+                0x000025b8        0x4 LONG 0x25fc __tdata_load_start
+                0x000025bc        0x4 LONG 0x20000014 __tdata_start
+                0x000025c0        0x4 LONG 0x0 ((__tdata_end - __tdata_start) / 0x4)
+                0x000025c4        0x4 LONG 0x25fc __fast_load_start
+                0x000025c8        0x4 LONG 0x20000014 __fast_start
+                0x000025cc        0x4 LONG 0x0 ((__fast_end - __fast_start) / 0x4)
+                0x000025d0                        __copy_table_end__ = .
+                0x000025d0                        . = ALIGN (0x4)
+
+.zero.table     0x000025d0       0x18
+                0x000025d0                        __zero_table_start__ = .
+                0x000025d0        0x4 LONG 0x20000014 __bss_start
+                0x000025d4        0x4 LONG 0x1f ((__bss_end - __bss_start) / 0x4)
+                0x000025d8        0x4 LONG 0x20000090 __sbss_start
+                0x000025dc        0x4 LONG 0x0 ((__sbss_end - __sbss_start) / 0x4)
+                0x000025e0        0x4 LONG 0x20000090 __tbss_start
+                0x000025e4        0x4 LONG 0x0 ((__tbss_end - __tbss_start) / 0x4)
+                0x000025e8                        __zero_table_end__ = .
+                0x000025e8                        . = ALIGN (0x4)
+                0x000025e8                        __etext = .
+                [!provide]                        PROVIDE (etext = .)
+                0x000025e8                        PROVIDE (_etext = .)
+                0x000025e8                        . = ALIGN (0x4)
+                0x000025e8                        __all_data_load_start = .
+                0x000025e8                        __data_load_start = .
+
+.data           0x20000000       0x14 load address 0x000025e8
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        __data_start = .
+                0x20000000                        __data_start__ = .
+ *(vtable)
+ *(.data* .gnu.linkonce.d.*)
+ .data.SystemCoreClock
+                0x20000000        0x4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+                0x20000000                SystemCoreClock
+ .data.uarte_instance_0
+                0x20000004        0x8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x20000004                uarte_instance_0
+ .data.uarte_instance_1
+                0x2000000c        0x8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+                0x2000000c                uarte_instance_1
+                0x20000014                        . = ALIGN (0x4)
+ *(.jcr*)
+                0x00000014                        __data_size = SIZEOF (.data)
+                0x20000014                        __data_end = (__data_start + __data_size)
+                0x20000014                        __data_end__ = __data_end
+                0x000025fc                        __data_load_end = (__data_load_start + __data_size)
+                0x00000001                        ASSERT (((__data_load_start == __data_load_end) || ((__data_load_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .data is too large to fit in FLASH memory segment)
+                0x00000001                        ASSERT (((__data_start == __data_end) || ((__data_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .data is too large to fit in RAM memory segment)
+
+.tm_clone_table
+                0x20000014        0x0 load address 0x000025fc
+ .tm_clone_table
+                0x20000014        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .tm_clone_table
+                0x20000014        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+
+.igot.plt       0x20000014        0x0 load address 0x000025fc
+ .igot.plt      0x20000014        0x0 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+                0x20000014                        . = ALIGN (0x4)
+                0x000025fc                        __sdata_load_start = ALIGN (__data_load_end, 0x4)
+
+.sdata          0x20000014        0x0 load address 0x000025fc
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        __sdata_start = .
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x00000000                        __sdata_size = SIZEOF (.sdata)
+                0x20000014                        __sdata_end = (__sdata_start + __sdata_size)
+                0x000025fc                        __sdata_load_end = (__sdata_load_start + __sdata_size)
+                0x00000001                        ASSERT (((__sdata_load_start == __sdata_load_end) || ((__sdata_load_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .sdata is too large to fit in FLASH memory segment)
+                0x00000001                        ASSERT (((__sdata_start == __sdata_end) || ((__sdata_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .sdata is too large to fit in RAM memory segment)
+                0x20000014                        . = ALIGN (0x4)
+                0x000025fc                        __tdata_load_start = ALIGN (__sdata_load_end, 0x4)
+
+.tdata          0x20000014        0x0 load address 0x000025fc
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        __tdata_start = .
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+ *(.stdata .stdata.*)
+                0x00000000                        __tdata_size = SIZEOF (.tdata)
+                0x20000014                        __tdata_end = (__tdata_start + __tdata_size)
+                0x000025fc                        __tdata_load_end = (__tdata_load_start + __tdata_size)
+                0x00000001                        ASSERT (((__tdata_load_start == __tdata_load_end) || ((__tdata_load_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .tdata is too large to fit in FLASH memory segment)
+                0x00000001                        ASSERT (((__tdata_start == __tdata_end) || ((__tdata_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .tdata is too large to fit in RAM memory segment)
+                0x20000014                        . = ALIGN (0x4)
+                0x000025fc                        __fast_load_start = ALIGN (__tdata_load_end, 0x4)
+
+.fast           0x20000014        0x0 load address 0x000025fc
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        __fast_start = .
+ *(.fast .fast.*)
+ *(.fastcode .fastcode.*)
+ *(.fastdata .fastdata.*)
+ *(.ramcode*)
+                0x00000000                        __fast_size = SIZEOF (.fast)
+                0x20000014                        __fast_end = (__fast_start + __fast_size)
+                0x000025fc                        __fast_load_end = (__fast_load_start + __fast_size)
+                0x00000001                        ASSERT (((__fast_load_start == __fast_load_end) || ((__fast_load_end - ORIGIN (FLASH)) <= LENGTH (FLASH))), error: .fast is too large to fit in FLASH memory segment)
+                0x00000001                        ASSERT (((__fast_start == __fast_end) || ((__fast_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .fast is too large to fit in RAM memory segment)
+                0x20000014                        . = ALIGN (0x4)
+                0x20000014                        _edata = .
+                [!provide]                        PROVIDE (edata = .)
+                [!provide]                        PROVIDE (__edata = .)
+                0x20000014                        . = ALIGN (0x4)
+
+.noinit         0x20000014        0x0
+                0x20000014                        __noinit_start = .
+                [!provide]                        PROVIDE (__noinit_start__ = .)
+ *(.noinit .noinit.*)
+ *(.no_init .no_init.*)
+ *(.noninit .noninit.*)
+ *(.non_init .non_init.*)
+                0x20000014                        . = ALIGN (0x4)
+                0x00000000                        __noinit_size = SIZEOF (.noinit)
+                0x20000014                        __noinit_end = (__noinit_start + __noinit_size)
+                0x20000014                        __noinit_end__ = __noinit_end
+                0x00000001                        ASSERT (((__noinit_start == __noinit_end) || ((__noinit_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .noinit is too large to fit in RAM memory segment)
+                0x20000014                        . = ALIGN (0x4)
+
+.bss            0x20000014       0x7c load address 0x000025fc
+                0x20000014                        __bss_start = .
+                0x20000014                        PROVIDE (__bss_start__ = .)
+ *(.bss* .gnu.linkonce.b.*)
+ .bss.completed.1
+                0x20000014        0x1 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ *fill*         0x20000015        0x3 
+ .bss.object.0  0x20000018       0x18 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .bss.rxByte0   0x20000030        0x1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.rxByte1   0x20000031        0x1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ *fill*         0x20000032        0x2 
+ .bss.rx_buffer0
+                0x20000034        0x2 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ *fill*         0x20000036        0x2 
+ .bss.rx_buffer1
+                0x20000038        0x2 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.head0     0x2000003a        0x1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.head1     0x2000003b        0x1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .bss.m_cb      0x2000003c       0x48 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .bss.m_cb      0x20000084        0x8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .bss.__stdio_exit_handler
+                0x2000008c        0x4 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+                0x2000008c                __stdio_exit_handler
+ *(.dynbss)
+ *(COMMON)
+                0x20000090                        . = ALIGN (0x4)
+                0x0000007c                        __bss_size = SIZEOF (.bss)
+                0x20000090                        __bss_end = (__bss_start + __bss_size)
+                0x20000090                        __bss_end__ = __bss_end
+                0x00000001                        ASSERT (((__bss_start == __bss_end) || ((__bss_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .bss is too large to fit in RAM memory segment)
+                0x20000090                        . = ALIGN (0x4)
+
+.sbss           0x20000090        0x0
+                0x20000090                        __sbss_start = .
+                0x20000090                        __sbss_start__ = __sbss_start
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.dynsbss)
+                0x20000090                        . = ALIGN (0x4)
+                0x00000000                        __sbss_size = SIZEOF (.sbss)
+                0x20000090                        __sbss_end = (__sbss_start + __sbss_size)
+                0x20000090                        __sbss_end__ = __sbss_end
+                0x00000001                        ASSERT (((__sbss_start == __sbss_end) || ((__sbss_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .sbss is too large to fit in RAM memory segment)
+                0x20000090                        . = ALIGN (0x4)
+
+.tbss           0x20000090        0x0
+                0x20000090                        __tbss_start = .
+                0x20000090                        __tbss_start__ = __tbss_start
+                0x20000090                        . = ALIGN (0x4)
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+ *(.stbss .stbss.*)
+                0x20000090                        . = ALIGN (0x4)
+                0x00000000                        __tbss_size = SIZEOF (.tbss)
+                0x20000090                        __tbss_end = (__tbss_start + __tbss_size)
+                0x20000090                        __tbss_end__ = __tbss_end
+                0x00000001                        ASSERT (((__tbss_start == __tbss_end) || ((__tbss_end - ORIGIN (RAM)) <= LENGTH (RAM))), error: .tbss is too large to fit in RAM memory segment)
+                0x20000090                        . = ALIGN (0x4)
+                0x20000090                        . = SEGMENT_START ("ldata-segment", .)
+                0x20000090                        . = ALIGN (0x4)
+
+.heap           0x20000090     0x4000
+                0x20000090                        __heap_start = .
+                0x20000090                        __HeapBase = .
+                0x20000090                        __heap_base = .
+                0x20000090                        __end = .
+                0x20000090                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                [!provide]                        PROVIDE (__end__ = .)
+ *(.heap*)
+ .heap          0x20000090     0x4000 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+                0x20004090                        __HeapLimit = .
+                0x20004090                        __heap_limit = .
+                0x20004090                        __heap_end = .
+
+.stack_dummy    0x20000090     0x4000
+ *(.stack*)
+ .stack         0x20000090     0x4000 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+                0x20040000                        __stack_end = (ORIGIN (RAM) + LENGTH (RAM))
+                0x20040000                        __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+                0x2003c000                        __StackLimit = (__StackTop - SIZEOF (.stack_dummy))
+                0x20040000                        PROVIDE (__stack = __StackTop)
+                0x00000001                        ASSERT ((__StackLimit >= __HeapLimit), region RAM overflowed with stack)
+                0x00000014                        DataInitFlashUsed = (__bss_start - __data_start)
+                0x000025e8                        CodeFlashUsed = (_etext - ORIGIN (FLASH))
+                0x000025fc                        TotalFlashUsed = (CodeFlashUsed + DataInitFlashUsed)
+                0x00000001                        ASSERT ((TotalFlashUsed <= LENGTH (FLASH)), region FLASH overflowed with .data and user data)
+OUTPUT(C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrf_test1.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x36
+ .ARM.attributes
+                0x00000000       0x26 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crti.o
+ .ARM.attributes
+                0x00000026       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x0000005e       0x24 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+ .ARM.attributes
+                0x00000082       0x24 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .ARM.attributes
+                0x000000a6       0x3a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .ARM.attributes
+                0x000000e0       0x3a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .ARM.attributes
+                0x0000011a       0x3a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .ARM.attributes
+                0x00000154       0x3a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .ARM.attributes
+                0x0000018e       0x3a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .ARM.attributes
+                0x000001c8       0x3a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .ARM.attributes
+                0x00000202       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x0000023a       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000272       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x000002aa       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x000002e2       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
+ .ARM.attributes
+                0x0000031a       0x38 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000352       0x26 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crtn.o
+
+.comment        0x00000000       0x44
+ .comment       0x00000000       0x44 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+                                 0x45 (size before relaxing)
+ .comment       0x00000044       0x45 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .comment       0x00000044       0x45 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .comment       0x00000044       0x45 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .comment       0x00000044       0x45 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .comment       0x00000044       0x45 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_line_str
+                0x00000000      0x15c
+ .debug_line_str
+                0x00000000      0x15c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard/crt0.o
+                                 0xda (size before relaxing)
+ .debug_line_str
+                0x0000015c       0x82 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+
+.debug_line     0x00000000     0x540e
+ .debug_line    0x00000000       0x84 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .debug_line    0x00000084     0x19b7 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_line    0x00001a3b      0xa4a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_line    0x00002485      0x35e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_line    0x000027e3     0x1634 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_line    0x00003e17      0x83e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_line    0x00004655      0xdb9 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_info     0x00000000     0x8540
+ .debug_info    0x00000000      0x2d8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .debug_info    0x000002d8     0x2c1d C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_info    0x00002ef5     0x161d C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_info    0x00004512      0x52c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_info    0x00004a3e     0x246d C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_info    0x00006eab      0x32d C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_info    0x000071d8     0x1368 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_abbrev   0x00000000     0x103e
+ .debug_abbrev  0x00000000       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .debug_abbrev  0x00000028      0x251 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_abbrev  0x00000279      0x3ca C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_abbrev  0x00000643      0x126 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_abbrev  0x00000769      0x3c0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_abbrev  0x00000b29      0x1ef C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_abbrev  0x00000d18      0x326 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_aranges  0x00000000      0x958
+ .debug_aranges
+                0x00000000       0x20 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+ .debug_aranges
+                0x00000020      0x398 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_aranges
+                0x000003b8       0xa8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_aranges
+                0x00000460       0x30 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_aranges
+                0x00000490      0x2c8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_aranges
+                0x00000758       0x70 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_aranges
+                0x000007c8      0x190 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_str      0x00000000    0x99be5
+ .debug_str     0x00000000    0x99be5 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/gcc_startup_nrf5340_application.S.o
+                                0x41e (size before relaxing)
+ .debug_str     0x00099be5    0x845f4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_str     0x00099be5    0x95615 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_str     0x00099be5    0x8037e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_str     0x00099be5    0x95660 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_str     0x00099be5    0x93498 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_str     0x00099be5    0x94712 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_rnglists
+                0x00000000      0x6df
+ .debug_rnglists
+                0x00000000      0x2ae C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_rnglists
+                0x000002ae       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_rnglists
+                0x00000329       0x1f C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_rnglists
+                0x00000348      0x21c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_rnglists
+                0x00000564       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_rnglists
+                0x000005b4      0x12b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_macro    0x00000000    0x18ffc
+ .debug_macro   0x00000000      0x16a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x0000016a      0xaf0 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00000c5a       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00000c7c       0x56 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00000cd2       0x51 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00000d23      0x103 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00000e26       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00000e90      0x1df C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x0000106f       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00001091       0x2e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x000010bf       0x50 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x0000110f       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x0000112b       0x29 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00001154       0xfb C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x0000124f     0x1685 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x000028d4       0x5e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00002932      0x7ba C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x000030ec    0x1248c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00015578       0x52 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x000155ca       0x12 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x000155dc       0x6a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00015646      0x44e C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00015a94      0x5e4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_macro   0x00016078      0x378 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000163f0       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x0001640c      0x5f9 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00016a05      0x189 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00016b8e       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00016c09       0x2a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00016c33       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00016c6f       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00016ca3      0x38c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x0001702f       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00017045       0x4a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x0001708f       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000170c3       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000170d3       0x58 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x0001712b      0x1de C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00017309       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00017319       0x3c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00017355       0x7c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000173d1       0x17 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000173e8       0xee C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000174d6      0xa39 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00017f0f       0x64 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00017f73      0x10f C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00018082      0x157 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000181d9       0xf1 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000182ca       0x34 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000182fe       0x4c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x0001834a       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00018360       0x46 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000183a6       0x1d C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000183c3       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000183e5       0x17 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000183fc       0x7b C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00018477       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00018487       0x1c C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000184a3       0x10 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000184b3       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000184c9       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x000184df      0x12a C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00018609       0x16 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x0001861f       0x22 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_macro   0x00018641       0xf6 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_macro   0x00018737      0x2e6 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00018a1d       0x28 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00018a45       0x41 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_macro   0x00018a86      0x2b8 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_macro   0x00018d3e      0x2be C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+
+.debug_frame    0x00000000     0x2a94
+ .debug_frame   0x00000000     0x10bc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/system_nrf5340_application.c.o
+ .debug_frame   0x000010bc      0x2a4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/main.c.o
+ .debug_frame   0x00001360       0x78 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/dwt.c.o
+ .debug_frame   0x000013d8      0xc74 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_uarte.c.o
+ .debug_frame   0x0000204c      0x1a4 C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_systick.c.o
+ .debug_frame   0x000021f0      0x6cc C:/Users/obn25002/Documents/DVA-271/nrfx/src/labb1/../../build/nrfx_rtc.c.o
+ .debug_frame   0x000028bc       0x28 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-exit.o)
+ .debug_frame   0x000028e4      0x144 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00002a28       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x00002a48       0x2c C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libc_nano.a(libc_a-init.o)
+ .debug_frame   0x00002a74       0x20 C:/Apps/arm-toolchain/bin/../lib/gcc/arm-none-eabi/13.2.1/thumb/v8-m.main+fp/hard\libnosys.a(_exit.o)
