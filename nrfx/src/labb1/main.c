@@ -83,37 +83,6 @@ void uarte_init(void)
     nrfx_uarte_rx(&uarte_instance_1, &rxByte1, 1);
 }
 
-// Blockerande skrivning. Datat kopieras till en statisk buffer så att DMA:n
-// har stabilt minne (måste ligga i RAM, inte t.ex. flash).
-static void uarte_write_blocking(int uart, const uint8_t *data, size_t len)
-{
-    static uint8_t tx_buffer0[BUF_SIZE];    //Static då buffert måste finnas kvar
-    static uint8_t tx_buffer1[BUF_SIZE];
-    uint8_t *tx_buffer;
-    nrfx_uarte_t *inst;
-
-    //nrfx_uarte_t *inst = (uart == 0) ? &uarte_instance_0 : &uarte_instance_1;
-    //uint8_t *txbuf     = (uart == 0) ? txbuf0 : txbuf1;
-    if (uart == 0)  // UARTE0 (PC)
-    {
-        inst = &uarte_instance_0;
-        tx_buffer = tx_buffer0;
-    }
-    else    // UARTE1 (Pi)
-    {
-        inst = &uarte_instance_1;
-        tx_buffer = tx_buffer1;
-    }
-
-    if (len > BUF_SIZE) len = BUF_SIZE; // begränsa om buffert går över max size
-
-    while (nrfx_uarte_tx_in_progress(inst)) {}   // vänta på ev. tidigare TX
-    memcpy(tx_buffer, data, len);   // kopiera data till statisk buffer
-    nrfx_err_t err = nrfx_uarte_tx(inst, tx_buffer, len, 0);
-    (void)err; // Ingen error check för jag lat
-    while (nrfx_uarte_tx_in_progress(inst)) {}  // Vänta tills sändningen är klar
-}
-
 //Bit bang
 void uart_bb_tx(uint32_t pin, uint8_t data, float baudrate)
 {
@@ -164,6 +133,38 @@ static void bb_send_string(const char *s, float baud)
     }
 }
 
+// Blockerande skrivning. Datat kopieras till en statisk buffer så att DMA:n
+// har stabilt minne (måste ligga i RAM, inte t.ex. flash).
+static void uarte_write_blocking(int uart, const uint8_t *data, size_t len)
+{
+    static uint8_t tx_buffer0[BUF_SIZE];    //Static då buffert måste finnas kvar
+    static uint8_t tx_buffer1[BUF_SIZE];
+    uint8_t *tx_buffer;
+    nrfx_uarte_t *inst;
+
+    //nrfx_uarte_t *inst = (uart == 0) ? &uarte_instance_0 : &uarte_instance_1;
+    //uint8_t *txbuf     = (uart == 0) ? txbuf0 : txbuf1;
+    if (uart == 0)  // UARTE0 (PC)
+    {
+        inst = &uarte_instance_0;
+        tx_buffer = tx_buffer0;
+    }
+    else    // UARTE1 (Pi)
+    {
+        inst = &uarte_instance_1;
+        tx_buffer = tx_buffer1;
+    }
+
+    if (len > BUF_SIZE) len = BUF_SIZE; // begränsa om buffert går över max size
+
+    while (nrfx_uarte_tx_in_progress(inst)) {}   // vänta på ev. tidigare TX
+    memcpy(tx_buffer, data, len);   // kopiera data till statisk buffer
+    //nrfx_err_t err = nrfx_uarte_tx(inst, tx_buffer, len, 0);
+    bb_send_string((const char *)tx_buffer, 115200.0f); // Skicka via bit-bang
+    //(void)err; // Ingen error check för jag lat
+    while (nrfx_uarte_tx_in_progress(inst)) {}  // Vänta tills sändningen är klar
+}
+
 int main(void)
 {
     uarte_init();
@@ -175,29 +176,29 @@ int main(void)
     nrf_gpio_pin_set(PIN_BB_TX);
     nrfx_systick_delay_ms(10);
 
-    while (1)
-    {
-        bb_send_string("Hello Pi\r\n", 115200.0f);
-        nrfx_systick_delay_ms(500);
-    }
-
     // while (1)
     // {
-    //     // Pi (UARTE1) -> eka tillbaka till Pi, och vidare till PC (UARTE0)
-    //     while (tail1 != head1)
-    //     {
-    //         uint8_t c = (uint8_t)rx_buffer1[tail1];
-    //         tail1 = (tail1 + 1) % BUF_SIZE;
-    //         uarte_write_blocking(0, &c, 1);   // skicka till dator
-    //     }
-
-    //     // PC (UARTE0) -> skicka vidare till Pi
-    //     while (tail0 != head0)
-    //     {
-    //         uint8_t c = (uint8_t)rx_buffer0[tail0];
-    //         tail0 = (tail0 + 1) % BUF_SIZE;
-    //         uarte_write_blocking(1, &c, 1);  // skicka till pi
-
-    //     }
+    //     bb_send_string("Hello Pi\r\n", 115200.0f);
+    //     nrfx_systick_delay_ms(500);
     // }
+
+    while (1)
+    {
+        // Pi (UARTE1) -> Skicka vidare till PC (UARTE0)
+        while (tail1 != head1)
+        {
+            uint8_t c = (uint8_t)rx_buffer1[tail1];
+            tail1 = (tail1 + 1) % BUF_SIZE;
+            uarte_write_blocking(0, &c, 1);   // skicka till dator
+        }
+
+        // // PC (UARTE0) -> skicka vidare till Pi
+        // while (tail0 != head0)
+        // {
+        //     uint8_t c = (uint8_t)rx_buffer0[tail0];
+        //     tail0 = (tail0 + 1) % BUF_SIZE;
+        //     uarte_write_blocking(1, &c, 1);  // skicka till pi
+
+        // }
+    }
 }
