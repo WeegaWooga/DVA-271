@@ -33,4 +33,8 @@ int32_t has_new_data(void);
 uint16_t sample_data_ch1(void);
 uint16_t sample_data_ch0(void);
 
+uint16_t set_gain(uint8_t gain);
+uint16_t set_integration_time(uint8_t time);
+uint16_t set_measurement_rate(uint8_t rate);
+
 #endif

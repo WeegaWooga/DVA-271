@@ -25,11 +25,10 @@ int main(void)
 
     while(1)
     {
-
         uint16_t ch0 = sample_data_ch0();
         uint16_t ch1 = sample_data_ch1();
 
-        /printf("CH0=%u CH1=%u\n", ch0, ch1);
+        printf("CH0=%u CH1=%u\n", ch0, ch1);
 
         sleep(1);
         int status = has_new_data();
