@@ -97,6 +97,13 @@ static float get_integration_time(void)
     }
 }
 
+void print_register(void)
+{
+    printf("\nGain bits: %u\n", (read_byte(ALS_CONTR) >> 2) & 0x07);
+    printf("Integration bits: %u\n", (read_byte(ALS_MEAS_RATE) >> 3) & 0x07);
+    printf("Measurement bits: %u\n\n", read_byte(ALS_MEAS_RATE) & 0x07);
+}
+
 int32_t init(int adapter_nr)
 {
     sprintf(filename, "/dev/i2c-%d", adapter_nr);
@@ -244,6 +251,7 @@ uint16_t set_gain(uint8_t gain)
     {
         case 0:
             reg_value = 0x00; // Avstängd
+            printf("Sensor avstängd");
             break;
         case 1:
             reg_value = 0x01; // Gain 1x
@@ -251,20 +259,20 @@ uint16_t set_gain(uint8_t gain)
         case 2:
             reg_value = 0x05; // Gain 2x
             break;
-        case 4:
+        case 3:
             reg_value = 0x09; // Gain 4x
             break;
-        case 8:
+        case 4:
             reg_value = 0x0D; // Gain 8x
             break;
-        case 48:
+        case 5:
             reg_value = 0x19; // Gain 48x
             break;
-        case 96:
+        case 6:
             reg_value = 0x1D; // Gain 96x
             break;
         default:
-            printf(stderr, "Invalid gain value: %d\n", gain);
+            printf("Invalid gain value: %d\n", gain);
             return -1;
     }
 
@@ -281,22 +289,22 @@ uint16_t set_measurement_rate(uint8_t rate)
     uint8_t bits;
     switch (rate)
     {
-        case 50:
+        case 0:
             bits = 0x00; // 50 ms
             break;
-        case 100:
+        case 1:
             bits = 0x01; // 100 ms
             break;
-        case 200:
+        case 2:
             bits = 0x02; // 200 ms
             break;
-        case 500:
-            bits = 0x03; // 500 ms
+        case 3:
+            bits = 0x03; // 500 ms  default
             break;
-        case 1000:
+        case 4:
             bits = 0x04; // 1000 ms
             break;
-        case 2000:
+        case 5:
             bits = 0x05; // 2000 ms
             break;
         default:
@@ -327,28 +335,28 @@ uint16_t set_integration_time(uint8_t time)
     uint8_t bits;
     switch (time)
     {
-        case 100:
-            bits = 0x00; // 100 ms
+        case 0:
+            bits = 0x00; // 100 ms  default
             break;
-        case 50:
+        case 1:
             bits = 0x01; // 50 ms
             break;
-        case 200:
+        case 2:
             bits = 0x02; // 200 ms
             break;
-        case 400:
+        case 3:
             bits = 0x03; // 400 ms
             break;
-        case 150:
+        case 4:
             bits = 0x04; // 150 ms
             break;
-        case 250:
+        case 5:
             bits = 0x05; // 250 ms
             break;
-        case 300:
+        case 6:
             bits = 0x06; // 300 ms
             break;
-        case 350:
+        case 7:
             bits = 0x07; // 350 ms
             break;
         default:
@@ -373,4 +381,3 @@ uint16_t set_integration_time(uint8_t time)
     }
     return 0;
 }
-

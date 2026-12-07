@@ -27,6 +27,8 @@
 #define ALS_DATA_CH0_LOW 0x8A
 #define ALS_DATA_CH0_HIGH 0x8B
 
+void print_register(void);
+
 int32_t init(int adapter_nr);
 int32_t set_active(void);
 int32_t has_new_data(void);
